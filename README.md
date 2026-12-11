@@ -22,8 +22,8 @@ I bridge business strategy, regulatory compliance, and engineering execution. Wi
 ---
 
 ### 📌 Featured Repositories
-* **[realtime-payment-circuit-breaker](https://github.com/USERNAME_KAMU/realtime-payment-circuit-breaker)** – System design blueprint for real-time payment circuit breakers, webhook incident alerts, and maker-checker governance.
-* **[payment-funnel-sql-analysis](https://github.com/USERNAME_KAMU/payment-funnel-sql-analysis)** – SQL analytics framework for measuring payment method success rates, adoption share, and checkout drop-off friction..
+* **[realtime-payment-circuit-breaker](https://github.com/danangaryop/realtime-payment-circuit-breaker)** – System design blueprint for real-time payment circuit breakers, webhook incident alerts, and maker-checker governance.
+* **[payment-funnel-sql-analysis](https://github.com/danangaryop/payment-funnel-sql-analysis)** – SQL analytics framework for measuring payment method success rates, adoption share, and checkout drop-off friction..
 
 ---
 
