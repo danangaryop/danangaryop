@@ -21,11 +21,10 @@ I bridge business strategy, regulatory compliance, and engineering execution. Wi
 
 ---
 
-### 📌 Featured Repositories
-*(Ganti bagian ini dengan 3–4 link repository portofolio yang akan kamu buat di bawah)*
-* **[Real-Time Payment & Webhook Architecture Blueprint](#)** – System design patterns for idempotent payment processing, retry logic, and circuit breakers.
-* **[SDLC & Issue Tracking Workflow Automation](#)** – Self-hosted project management setup using Docker, Plane.so, and n8n webhooks to automate status transitions and alerts.
-* **[Payment Funnel & Drop-Off Analytics (SQL + Python)](#)** – Data analysis framework for diagnosing checkout friction and payment method success rates.
+### 🎯 Core Focus Areas
+* **Real-Time Payment & Banking Architecture:** Designing reliable API integrations, webhook event flows, idempotency controls, and circuit-breaker mechanisms for high-volume transactions.
+* **Conversion & Funnel Optimization:** Using SQL and product analytics to diagnose checkout friction, optimize payment method routing, and improve activation rates.
+* **Compliance & Risk Automation:** Translating regulatory and audit requirements into scalable maker-checker workflows and automated operational alerts..
 
 ---
 
