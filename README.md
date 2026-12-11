@@ -21,6 +21,12 @@ I bridge business strategy, regulatory compliance, and engineering execution. Wi
 
 ---
 
+### 📌 Featured Repositories
+* **[realtime-payment-circuit-breaker](https://github.com/USERNAME_KAMU/realtime-payment-circuit-breaker)** – System design blueprint for real-time payment circuit breakers, webhook incident alerts, and maker-checker governance.
+* **[payment-funnel-sql-analysis](https://github.com/USERNAME_KAMU/payment-funnel-sql-analysis)** – SQL analytics framework for measuring payment method success rates, adoption share, and checkout drop-off friction..
+
+---
+
 ### 🎯 Core Focus Areas
 * **Real-Time Payment & Banking Architecture:** Designing reliable API integrations, webhook event flows, idempotency controls, and circuit-breaker mechanisms for high-volume transactions.
 * **Conversion & Funnel Optimization:** Using SQL and product analytics to diagnose checkout friction, optimize payment method routing, and improve activation rates.
